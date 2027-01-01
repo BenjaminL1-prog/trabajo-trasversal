@@ -1,0 +1,12 @@
+target/
+out/
+lib/
+*.class
+*.jar
+*.zip
+.idea/
+*.iml
+.env
+.env.*
+!.env.example
+.DS_Store
