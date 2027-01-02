@@ -50,8 +50,6 @@ intentar reutilizar datos.
 ```sh
 git clone https://github.com/BenjaminL1-prog/trabajo-trasversal.git
 cd trabajo-trasversal
-# Mientras la PR esté en revisión:
-git switch portfolio/foundation
 mysql -u root -p
 ```
 
@@ -143,10 +141,10 @@ No ejecutes las pruebas de integración sobre una base real.
 - El stock representa ejemplares disponibles, no inventario total. Las
   ediciones comprueban el stock mostrado originalmente para no sobrescribir
   cambios de préstamos o devoluciones.
-- Las consultas se ejecutan de forma sincrónica en las ventanas. Falta la
-  validación visual en un equipo con entorno gráfico.
+- Las consultas se ejecutan de forma sincrónica en las ventanas. CI verifica la apertura
+  en una pantalla virtual y guarda capturas; no sustituye pruebas de interacción completas.
 - El ZIP académico no forma parte del nuevo árbol de código; queda en el
-  historial y en la rama original mientras la PR esté en revisión. No
+  historial de Git. No
   contiene una migración de las contraseñas anteriores.
 
 Referencia técnica de seguridad: [OWASP Password Storage Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html).
